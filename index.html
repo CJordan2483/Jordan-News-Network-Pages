@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JNN • International · Private preview</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);--paper:#fcfdff;--ink:#102437;--trim:#006b61;--metal:#69edd0;--sky:#005d72;--rule:#bfd2d6;--face:Georgia,serif;font:16px Arial,sans-serif}
+.wrap{width:min(94%,1320px);margin:auto}
+header,footer{background:#07121c;color:#f2f8ff}
+.tools,.tools div,.brand,.nav,footer .wrap{display:flex;align-items:center;gap:1rem}
+.tools,.nav{justify-content:space-between;flex-wrap:wrap}
+.tools,footer{font:bold 12px Arial;letter-spacing:.055em}
+.tools{padding:8px 0}.tools div{gap:4px}button{border:1px solid #526274;background:transparent;color:inherit;padding:8px 12px;cursor:pointer;font-weight:bold}
+.sky{background:linear-gradient(90deg,#020708e8,transparent 85%),url(earth.png) center 21%/cover;border-block:1px solid var(--metal)}
+.brand{height:clamp(135px,13vw,210px);gap:3vw;text-shadow:0 2px 7px #000}
+.logo{font:bold italic clamp(80px,10vw,155px)/1 Georgia;letter-spacing:-.105em;color:transparent;background:linear-gradient(#fff 15%,#edf7ff 37%,#879bab 54%,#d7e6f4 65%,#ffffff 80%);background-clip:text;text-shadow:none;filter:drop-shadow(1px 4px 1px #071524);padding-right:.16em}
+.word{font:700 clamp(18px,2.5vw,42px) var(--face);border-left:1px solid var(--metal);padding-left:2vw}
+.word small{display:block;font:700 clamp(10px,1vw,15px) Arial;letter-spacing:.33em;color:var(--metal);margin-top:9px}
+.nav{padding:13px 0;font-weight:bold;font-size:clamp(13px,1.2vw,18px)}.nav span:first-child{color:var(--metal)}
+main{display:grid;grid-template-columns:1.45fr 1fr;gap:2vw;padding:24px 0}
+article{padding-right:2vw;border-right:1px solid var(--rule)}
+.tag{font:bold 12px Arial;letter-spacing:.12em;text-transform:uppercase;color:var(--trim)}
+h1,h2,h3,p{margin:10px 0}h1,h2,h3{font-family:var(--face);line-height:1.01;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(36px,4.45vw,72px)}h2{font-size:clamp(28px,2.85vw,50px)}h3{font-size:clamp(21px,2vw,32px)}
+p{font:18px/1.4 Georgia;opacity:.88}
+img{display:block;width:100%}
+.stage{margin-top:18px}
+.desk{aspect-ratio:2.38;background:url(desk.png) center/cover;margin:12px 0}
+.ad{display:grid;grid-template-columns:46% 1fr;align-items:center;background:#091520;color:#f6f9ff;margin-top:22px;border-bottom:4px solid var(--metal)}
+.ad div{padding:13px}.ad small{font-weight:bold;color:var(--metal);letter-spacing:.08em}
+footer strong{padding:16px}footer .wrap{font-size:15px}
+@media(max-width:760px){main{display:block}.tools,.nav{gap:10px;justify-content:center}.tools{font-size:10px}.word{font-size:16px}.word small{letter-spacing:.1em}.brand{height:112px}.logo{font-size:64px}article{border:0;padding:0;margin-bottom:25px}.nav{font-size:12px}.sky{background-position:72% top}.ad small{font-size:10px}footer .wrap{font-size:12px}}
+.sky{background-color:var(--sky);background-blend-mode:normal,luminosity}
+button:focus-visible{outline:2px solid white;outline-offset:2px}
+footer{margin-bottom:76px}
+.ticker{position:fixed;bottom:0;left:0;width:100%;background:#07121c;color:white;display:flex;align-items:center;border-top:2px solid var(--metal);font:italic bold clamp(14px,1.5vw,22px) Arial;box-shadow:0 -3px 16px #0002}
+.ticker strong{padding:15px 3vw;background:var(--metal);color:#05111a;font-size:.87em;white-space:nowrap;transform:skew(-12deg);margin-left:-6px}
+.ticker button{margin:5px 12px;min-width:76px}
+.window{overflow:hidden;flex:1;margin-left:18px}
+.track{display:flex;width:max-content;animation:roll 46s linear infinite}
+.track span{white-space:nowrap;padding-right:3em}
+.track em{color:var(--metal);margin:0 2em}
+@keyframes roll{to{transform:translateX(-50%)}}
+.ticker.paused .track{animation-play-state:paused}
+@media(max-width:760px){
+.tools div{order:3;flex-wrap:wrap;justify-content:center}
+.ticker strong{white-space:normal;width:86px;padding:9px 14px}
+.ticker button{font-size:12px;margin:4px;min-width:58px;padding:9px 5px}
+.window{margin-left:9px}
+}
+.tools div{flex-wrap:wrap;justify-content:center}
+body{--accent:#006459;--dark:#092f34;--metal:#83f3db;--paper:white;--ink:#12171a;--trim:var(--accent)}
+body[data-tone=Plum]{--accent:#702a70;--dark:#27162d;--metal:#f5bafa}
+body[data-tone=Graphite]{--accent:#b3002c;--dark:#202023;--metal:#ff9aa8}
+body{
+  .tools{justify-content:space-between}
+  .sky{background:linear-gradient(100deg,#f6f8fa 0%,#cad3d7 34%,#e9edf1ed 53%,transparent 80%),url(earth.png) right 21%/66% auto no-repeat var(--accent);border:0}
+  .brand{height:clamp(98px,11vw,166px);text-shadow:none}
+  .logo{position:relative;isolation:isolate;font:italic 1000 clamp(68px,9vw,136px)/1 Arial;letter-spacing:-.08em;padding:0 .18em;color:white;background:none;filter:none;text-shadow:0 3px 3px #0008}
+  .logo::before{content:'';position:absolute;inset:6% 0;background:linear-gradient(145deg,var(--accent) 30%,var(--dark));transform:skew(-15deg);z-index:-1;box-shadow:-5px 0 white,-10px 0 var(--accent),-14px 0 white,-18px 0 var(--accent)}
+  .word{color:#121619;font:bold italic clamp(18px,2.35vw,40px) Arial;border:0;padding:0;letter-spacing:-.04em}
+  .word small{color:var(--accent);letter-spacing:.3em}
+  .nav{width:100%;max-width:none;padding:11px 4%;background:var(--dark);border-bottom:4px solid var(--accent)}
+  main{gap:16px;padding-top:16px}
+  article{display:flex;flex-direction:column;align-items:flex-start;padding-right:16px}
+  .stage{margin:0;height:auto;order:-1}
+  article .tag,.good small,.ticker strong{background:var(--accent);color:white;padding:7px 13px;font-style:italic;font-weight:900}
+  article .tag{transform:skew(-10deg);margin:-12px 0 0 8px}
+  h1,h2{border-bottom:4px solid var(--accent);padding-bottom:10px}
+  h1{font-size:clamp(32px,4vw,66px)}
+  aside>.tag,aside>p{display:none}
+  .desk{margin:0}
+  .good{display:grid;grid-template-columns:44% 1fr;align-items:center;gap:12px;margin:14px 0}
+  .good div{aspect-ratio:1.89;background:url(lessons.svg) center/cover}
+  .good h3{margin:0}
+  .good small{font:italic bold 11px Arial;display:inline-block;letter-spacing:.07em;margin-bottom:6px}
+  .ad{margin:0;grid-template-columns:34% 1fr;border-bottom-color:var(--accent);background:var(--dark)}
+  .ad h3{margin:4px 0;font:bold italic clamp(22px,2.5vw,40px) Arial}
+  .ticker{background:white;color:#141414;border-color:var(--accent)}
+  .ticker strong{padding:16px 3vw}
+  .ticker em{color:var(--accent)}
+  @media(max-width:760px){
+    .brand{padding-left:16px;gap:6vw}
+    .logo{font-size:15vw}
+    .word{font-size:4.5vw}
+    .word small{font-size:9px;letter-spacing:.08em}
+    .sky{background:linear-gradient(105deg,#c4cfd5,#fff 75%,#a6babd)}
+    article{padding:0}
+    .ticker strong{padding:10px 12px}
+    .tools div{flex-basis:100%}
+  }
+}
+body[data-tone=Ocean]{--accent:#1858ad;--dark:#071f4a;--metal:#8fdfff}
+body[data-tone=Jade]{--accent:#176532;--dark:#08291b;--metal:#a2ff96}
+body[data-tone=Ember]{--accent:#ad390c;--dark:#33190f;--metal:#ffb18d}
+body[data-tone=Ultraviolet]{--accent:#5932be;--dark:#22124b;--metal:#cab4ff}
+body[data-tone=Arctic]{--accent:#006783;--dark:#071d28;--metal:#66efff}
+header{background:var(--dark)}
+.tools{justify-content:space-between;gap:8px}
+.tools .controls{gap:8px}
+select,.controls button,dialog button{padding:9px 13px;background:#08121b;color:white;border:1px solid #ffffff66;font-weight:700;cursor:pointer}
+.controls .join,dialog button.primary{background:var(--metal);color:#071218}
+:focus-visible{outline:3px solid var(--metal);outline-offset:2px}
+body .nav{padding:0 3%;gap:0;background:linear-gradient(#ffffff19,transparent 48%,#0003),var(--dark);box-shadow:0 3px 7px #0003}
+.nav button,.ticker strong{position:relative;text-transform:uppercase;font:italic 900 clamp(14px,1.36vw,22px)/1 'Arial Black',Arial,sans-serif;letter-spacing:-.035em;text-shadow:0 2px 2px #0009}
+.nav button{color:white;border:0;flex:auto;padding:16px 6px;white-space:nowrap}
+.nav button+button:before{content:"";position:absolute;left:0;top:24%;height:52%;border-left:1px solid #ffffff65;transform:skew(-16deg)}
+.nav button:hover,.nav button[aria-current]{background:linear-gradient(120deg,#ffffff1c,transparent),var(--accent);color:white;box-shadow:inset 0 -4px var(--metal)}
+body .ticker strong{background:linear-gradient(110deg,#0005,transparent 54%,#ffffff24),var(--accent);padding:17px 26px 17px 32px;box-shadow:4px 0 white,10px 0 var(--accent),14px 0 white,18px 0 var(--dark);margin-right:12px;letter-spacing:-.04em;font-size:clamp(16px,1.65vw,27px)}
+.ticker strong:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 10px 3px 0;background:white;box-shadow:0 0 9px var(--metal)}
+#motion:hover{background:var(--dark);color:white}
+dialog{width:min(94vw,460px);padding:26px;border:0;border-top:6px solid var(--accent);background:var(--dark);color:white}
+dialog::backdrop{background:#020a12bc}
+dialog h2{font-size:32px;margin:22px 0 14px}
+dialog small{color:var(--metal);font-weight:bold;letter-spacing:.1em}
+dialog button.close{float:right;padding:5px 9px}
+[hidden]{display:none!important}dialog label{display:block;margin:14px 0;font:bold 14px Arial}
+dialog input{width:100%;padding:12px;margin-top:5px;font-size:16px}
+dialog .primary{width:100%;margin:6px 0}
+dialog .swap{background:none;border:0;text-decoration:underline;width:100%}
+dialog p{font:16px/1.5 Arial}
+@media(max-width:850px){
+ .tools span{display:block;width:100%;text-align:center;font-size:10px}.tools .controls{width:100%;justify-content:center;gap:5px}
+ .controls button,select{padding:9px 6px;font-size:12px}
+ body .nav{justify-content:center;padding:0 3px}.nav button{padding:13px 8px;font-size:13px}
+ body .ticker strong{width:104px;padding:9px 12px 9px 18px;font-size:16px}
+ .ticker strong:before{display:none}
+}
+</style>
+<body data-tone="Petrol">
+<header>
+<div class="tools wrap"><span>FALL RIVER, MA &nbsp; / &nbsp; <a href="https://mentalinsanity.com/productions.html" style="color:var(--metal);text-decoration:none">MENTAL INSANITY PRODUCTIONS ↗</a></span>
+<div class="controls"><label for="palette">Palette</label>
+<select id="palette"><option>Petrol</option><option>Plum</option><option>Graphite</option><option>Ocean</option><option>Jade</option><option>Ember</option><option>Ultraviolet</option><option>Arctic</option></select>
+<button id="login">Sign in</button><button id="join" class="join">Sign up</button></div></div>
+<div class="sky"><div class="brand wrap"><div class="logo">JNN</div><div class="word">JORDAN NEWS NETWORK<small>SLOGAN GOES HERE</small></div></div></div>
+<nav class="wrap nav" aria-label="Departments"><button aria-current="page">Newsroom</button><button>Articles</button><button>Humanity QA</button><button>My AI Dude</button><button>Music</button><button>Animal Affairs</button><button>A–Z</button></nav>
+</header>
+<main class="wrap">
+<article><div class="tag">MUSIC • THE WORKING MUSICIAN</div>
+<h1>What if the local gig is the dream?</h1>
+<p>Playing shows, teaching guitar and still making it home. CJ Jordan on the life you can build between the basement and the world tour.</p>
+<img class="stage" src="lead.jpg" alt="CJ on stage with his tobacco sunburst guitar, giving the camera the finger">
+</article>
+<aside><div class="tag">Animal Affairs &nbsp; / &nbsp; Satire</div><div class="desk" role="img" aria-label="Bunny and hamster anchors behind the JNN desk"></div>
+<h2><span class="tag" style="display:block;margin-top:8px">Animal Affairs • Satire</span>Hamster refuses to empty cheeks</h2><p>“We asked for the documents three weeks ago,” said the bunny. “He’s sitting right fucking next to me.”</p>
+<section class="good"><div role="img" aria-label="Guitar lesson graphic"></div><h3><small>GOOD NEWS • FICTION</small><br>Free guitar lessons fill local hall</h3></section><a class="ad" href="https://cjguitar.com/" style="text-decoration:none"><img src="sunburst.jpg" alt="CJ playing his tobacco sunburst guitar live"><div><small>ADVERTISEMENT</small><h3>CJ GUITAR</h3>Learn the riff.<br>Wake the neighbors.<br><br><small>VISIT CJ GUITAR ↗</small></div></a></aside>
+</main>
+<footer><div class="wrap"><strong>JNN WEATHER</strong> CURRENT CONDITIONS &nbsp; Outside. &nbsp; / &nbsp; FORECAST &nbsp; Look out the fucking window.</div></footer>
+<div class="ticker" role="region" aria-label="Satirical ticker">
+<strong>MONDAY UPDATE</strong>
+<div class="window"><div class="track"><span>Unfortunately, it is still Monday. <em>///</em> Tuesday has declined to comment. <em>///</em> A second clock has independently confirmed it is still fucking Monday. <em>///</em> Animal Affairs reports the hamster has filed for a shorter workweek. <em>///</em></span></div></div>
+<button type="button" id="motion">Pause</button>
+</div>
+<script>
+const ticker = document.querySelector('.ticker');
+const track = ticker.querySelector('.track');
+const repeat = track.firstElementChild.cloneNode(true);
+repeat.setAttribute('aria-hidden','true');
+track.append(repeat);
+const motion = document.querySelector('#motion');
+function pause(stopped) {
+  ticker.classList.toggle('paused',stopped);
+  motion.textContent = stopped ? 'Play' : 'Pause';
+}
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+pause(reduced.matches);
+reduced.onchange = () => pause(reduced.matches);
+motion.onclick = () => pause(!ticker.classList.contains('paused'));
+</script>
+<dialog id="panel" aria-labelledby="heading">
+<button class="close" aria-label="Close">✕</button>
+<small>JNN &nbsp; / &nbsp; NETWORK DESK</small>
+<h2 id="heading"></h2><p id="message"></p>
+</dialog>
+<script>
+const q = selector => document.querySelector(selector);
+const palette = q('#palette');
+palette.onchange = () => {
+  document.body.dataset.tone = palette.value;
+  try { localStorage.setItem('jnn.palette',palette.value); } catch {}
+};
+try {
+  const previous = localStorage.getItem('jnn.palette');
+  if ([...palette.options].some(o=>o.value===previous)) palette.value=previous;
+} catch {}
+palette.onchange();
+const panel=q('#panel');
+function show(title,copy){
+ q('#heading').textContent=title;q('#message').textContent=copy;panel.showModal()
+}
+q('.close').onclick=()=>panel.close();
+q('#login').onclick=q('#join').onclick=()=>show('JNN Membership','Registration and member sign-in are coming soon.');
+const departments={
+ 'Articles':'The Working Musician · What if the local gig is the dream?  /  Animal Affairs · Hamster refuses to empty cheeks.',
+ 'Humanity QA':'HUMAN-0001 · A meeting to reduce the number of meetings resulted in three more meetings. Status — reproduced.',
+ 'My AI Dude':'CJ asked for a few questions. The AI returned 160. Management has requested a definition of “few.”',
+ 'Music':'The Working Musician · What if the local gig is the dream? CJ Jordan on teaching, playing locally and making a life in music.',
+ 'Animal Affairs':'“We asked for the documents three weeks ago,” said the bunny. “He’s sitting right fucking next to me.”',
+ 'A–Z':'Animal Affairs · Articles · Humanity QA · Music · My AI Dude · Newsroom'
+};
+for(const button of document.querySelectorAll('nav button')){
+  const title=button.textContent;
+  button.onclick=()=> title==='Newsroom'?window.scrollTo(0,0):show(title,departments[title]);
+}
+</script><script>
+for (const [sel,title] of [['article','Music'],['aside h2','Animal Affairs'],['.desk','Animal Affairs'],['.good','Good News']]){
+ const el=document.querySelector(sel);el.tabIndex=0;el.setAttribute('role','button');el.style.cursor='pointer';
+ el.onclick=()=>show(title,departments[title]||'A fictional preview of our upcoming Good News desk.');
+ el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el.click()}}
+}
+</script></body></html>

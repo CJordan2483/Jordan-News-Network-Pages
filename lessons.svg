@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 244">
+<defs><radialGradient id="burst"><stop stop-color="#ffce77"/><stop offset=".64" stop-color="#b35a28"/><stop offset="1" stop-color="#1c1213"/></radialGradient></defs>
+<rect width="460" height="244" fill="#072633"/>
+<path fill="#0c615f" d="M0 0h295L55 244H0z"/><path stroke="#8bffe6" stroke-width="6" d="M0 8h460M0 236h460"/>
+<g transform="translate(328 139) rotate(-57)">
+<path fill="url(#burst)" stroke="#ffda95" stroke-width="3" d="M-26-57C5-49 14-87 85-65Q100-59 56-48Q16-30 65 14Q95 39 49 32C21 20 6 80-67 69C-143 60-126-88-26-57Z"/>
+<path fill="ivory" d="M-45-38L47-52Q10-30 41 13L-45 43Z"/><path fill="#241719" stroke="#c99c65" d="M25-13H196V13H25z"/>
+<path stroke="#ccc" stroke-width="2" d="M50-13v26m15-26v26m17-26v26m19-26v26m22-26v26m24-26v26M-56-5H192M-56 0H192M-56 5H192"/><path stroke="#292327" stroke-width="9" d="M-49-20v40m20-40v40m20-40v40"/>
+</g>
+<g font-family="Arial,sans-serif" font-weight="900" font-style="italic" fill="white"><text x="20" y="85" font-size="78">FREE</text><text x="20" y="146" font-size="57">GUITAR</text><text x="20" y="200" font-size="44" fill="#9affdc">LESSONS</text></g></svg>
