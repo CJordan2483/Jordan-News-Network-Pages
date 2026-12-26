@@ -125,11 +125,11 @@ dialog p{font:16px/1.5 Arial}
  .ticker strong:before{display:none}
 }
 </style>
-<body data-tone="Petrol">
+<body data-tone="Graphite">
 <header>
 <div class="tools wrap"><span>FALL RIVER, MA &nbsp; / &nbsp; <a href="https://mentalinsanity.com/productions.html" target="_blank" rel="noopener noreferrer" style="color:var(--metal);text-decoration:none">MENTAL INSANITY PRODUCTIONS ↗</a></span>
 <div class="controls"><label for="palette">Palette</label>
-<select id="palette"><option>Petrol</option><option>Plum</option><option>Graphite</option><option>Ocean</option><option>Jade</option><option>Ember</option><option>Ultraviolet</option><option>Arctic</option></select>
+<select id="palette"><option>Graphite</option><option>Petrol</option><option>Plum</option><option>Ocean</option><option>Jade</option><option>Ember</option><option>Ultraviolet</option><option>Arctic</option></select>
 <button id="login">Sign in</button><button id="join" class="join">Sign up</button></div></div>
 <div class="sky"><div class="brand wrap"><div class="logo">JNN</div><div class="word">JORDAN NEWS NETWORK<small>SLOGAN GOES HERE</small></div></div></div>
 <nav class="wrap nav" aria-label="Departments"><button aria-current="page">Newsroom</button><button>Articles</button><button>Humanity QA</button><button>My AI Dude</button><button>Music</button><button>Animal Affairs</button><button>A–Z</button></nav>
@@ -182,7 +182,7 @@ try {
   const previous = localStorage.getItem('jnn.palette');
   if ([...palette.options].some(o=>o.value===previous)) palette.value=previous;
 } catch {}
-palette.onchange();
+document.body.dataset.tone = palette.value;
 const panel=q('#panel');
 function show(title,copy){
  q('#heading').textContent=title;q('#message').textContent=copy;panel.showModal()
